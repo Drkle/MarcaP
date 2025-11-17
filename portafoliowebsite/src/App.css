@@ -1,0 +1,114 @@
+:root{
+  --primary:#0b7285; /* buen contraste */
+  --primary-2:#095f6d;
+}
+
+body { background:#f8fafb; }
+
+.site-title { color:var(--primary); font-weight:800; }
+
+.section {
+  background:#fff;
+  border:1px solid #eaeaea;
+  border-radius:16px;
+  padding:24px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+.section h2 {
+  color:var(--primary);
+  font-weight:700;
+  margin-bottom: .75rem;
+}
+
+.section h3 { font-weight:700; margin-top:1.25rem; }
+
+.section p { margin: 0.25rem 0 0.75rem; }
+
+.badge-chip {
+  display:inline-block; padding:.25rem .5rem; border-radius:999px;
+  background:#e6f4f7; color:var(--primary); border:1px solid #cfe8ec; margin:.125rem .25rem;
+}
+
+ul.clean { padding-left: 1rem; }
+
+.skip-link {
+  position:absolute; left:-999px; top:auto; width:1px; height:1px; overflow:hidden;
+}
+.skip-link:focus { position: static; width:auto; height:auto; }
+
+/* Panel genérico para todas las secciones */
+.section-card {
+  background:
+    radial-gradient(circle at top left, rgba(0, 92, 255, 0.08), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(52, 211, 153, 0.08), transparent 55%);
+  border-radius: 18px;
+  padding: 1.75rem 1.75rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(4px);
+}
+
+/* Fila título + icono */
+.section-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.section-title-icon {
+  font-size: 1.6rem;
+}
+
+/* Subtítulos con icono */
+.section-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1rem;
+  margin-top: 1.25rem;
+}
+
+.section-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, rgba(0, 92, 255, 0.5), rgba(52, 211, 153, 0.4));
+  margin: 0.75rem 0 1rem;
+}
+
+/* Listas "clean" más elegantes */
+.section ul.clean,
+.section ol.clean {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0.75rem;
+}
+
+.section ul.clean li,
+.section ol.clean li {
+  padding-left: 1.25rem;
+  position: relative;
+  margin-bottom: 0.35rem;
+}
+
+.section ul.clean li::before,
+.section ol.clean li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 0.15rem;
+  color: #005CFF;
+  font-weight: bold;
+}
+
+/* Chips de tecnologías (ya usas .badge-chip, los mejoramos) */
+.badge-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  margin: 0.15rem;
+  background: rgba(0, 92, 255, 0.12);
+  border: 1px solid rgba(0, 92, 255, 0.3);
+}
